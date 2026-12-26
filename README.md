@@ -1,7 +1,7 @@
-
 <div align="center">
 
-<img src="./metrics.svg" alt="Roshini Murugan - GitHub Metrics Dashboard" width="100%" />
+<img src="./metrics-left.svg" alt="Roshini Murugan - profile and repository stats" width="49%" align="top" />
+<img src="./metrics-right.svg" alt="Roshini Murugan - languages and contribution calendar" width="49%" align="top" />
 
 </div>
 
